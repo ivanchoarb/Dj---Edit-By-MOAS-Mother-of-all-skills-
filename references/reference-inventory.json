@@ -1,0 +1,75 @@
+[
+  {
+    "file": "COMETAS VERSION DJ DANDREES!!!p [40649662].mp3",
+    "duration_seconds": 252.05551,
+    "audio": {
+      "codec_name": "mp3",
+      "sample_rate": "44100",
+      "channels": 2,
+      "side_data_list": [
+        {}
+      ]
+    },
+    "status": "metadata_verified; musical analysis pending"
+  },
+  {
+    "file": "DANDREES Navideño Premium 1 (DESDE SEPTIEMBRE SE HACEN MIXES DE DICIEMBRE!! [L7d3zAgFtvo].m4a",
+    "duration_seconds": 132.307302,
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "status": "metadata_verified; musical analysis pending"
+  },
+  {
+    "file": "DANDREETON PREMIUM 2021 BY DJ DANDREES [1016908249].m4a",
+    "duration_seconds": 391.412971,
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "status": "metadata_verified; musical analysis pending"
+  },
+  {
+    "file": "Jowell y Randy Mix - Animal Dj (www.animaldj.co) [ce0XgIVspXY].m4a",
+    "duration_seconds": 490.544762,
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "status": "metadata_verified; musical analysis pending"
+  },
+  {
+    "file": "PREGONANDO By Dj Dandrees OFICIAL [OyBV7YJmJCw].m4a",
+    "duration_seconds": 168.089252,
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "status": "metadata_verified; musical analysis pending"
+  },
+  {
+    "file": "SALSA MIX # 1(cali pachanguero-cali aji- del puente para alla) BY DJ DANDREES [66630120].m4a",
+    "duration_seconds": 499.011338,
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "status": "metadata_verified; musical analysis pending"
+  },
+  {
+    "file": "YEISON JIMENEZ MIX (Q.E.P.D) BY DJ DANDREES (HOMENAJE) [wZuuVS_bhhw].m4a",
+    "duration_seconds": 1114.813243,
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "status": "metadata_verified; musical analysis pending"
+  }
+]
